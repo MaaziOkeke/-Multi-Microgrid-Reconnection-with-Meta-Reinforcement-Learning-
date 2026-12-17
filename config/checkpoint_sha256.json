@@ -1,0 +1,218 @@
+[
+  {
+    "seed": 5,
+    "cell": "MAML_tau",
+    "sha256": "d4d279bf8a3834f265500baa6dc8018314eeffc3ff3d01d4e2ce355e424d3bc5",
+    "selected_transition": "201600"
+  },
+  {
+    "seed": 5,
+    "cell": "MAML_no_tau",
+    "sha256": "bda22275d482e2f63f101a135bb5811864308c2e49ad97341c6e1c1c82edb6a5",
+    "selected_transition": "67200"
+  },
+  {
+    "seed": 5,
+    "cell": "SAC_tau",
+    "sha256": "0cc13e5f87289fcf09f1e51397cb56463ffcc0b6567fe5094d54a49dd6f0526e",
+    "selected_transition": "156800"
+  },
+  {
+    "seed": 5,
+    "cell": "SAC_no_tau",
+    "sha256": "6e7efca9ea06f1108acf9b1ff70741a1ec7865adba9a941f60e05ea24d9a04b9",
+    "selected_transition": "112000"
+  },
+  {
+    "seed": 6,
+    "cell": "MAML_tau",
+    "sha256": "379ba5081cd2fffc8e62ee4856303a71f98e00bea8844fe7bd88640363360b2d",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 6,
+    "cell": "MAML_no_tau",
+    "sha256": "21ec849b16a292784a7b000b36a1bfbc1582b229f122c68e40ce2a7c0d43ac59",
+    "selected_transition": "246400"
+  },
+  {
+    "seed": 6,
+    "cell": "SAC_tau",
+    "sha256": "c8bc4c1a0b85afbaea128137f357767b4f7e375ef5466a68334279fc57976421",
+    "selected_transition": "44800"
+  },
+  {
+    "seed": 6,
+    "cell": "SAC_no_tau",
+    "sha256": "428478e545584957cb6410edd9f8df9501d7c25b5d0ff3a6cae98e2b4b35121a",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 7,
+    "cell": "MAML_tau",
+    "sha256": "e6d54f0ea83510b4bee268c26245618a1487e8857ac2bcc4e9a0ceb52bc7d2fb",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 7,
+    "cell": "MAML_no_tau",
+    "sha256": "116062bfbe6629bdb4df2e59e9e8682276334aa60a625616fe49932dc8b2d0d2",
+    "selected_transition": "89600"
+  },
+  {
+    "seed": 7,
+    "cell": "SAC_tau",
+    "sha256": "187a38c202342d58d797890d1af532170d448b89f1f09d1a20139a0ae99f6026",
+    "selected_transition": "246400"
+  },
+  {
+    "seed": 7,
+    "cell": "SAC_no_tau",
+    "sha256": "4ce0a722a18550a91920c9504267666a452b42b79f335a344549fa1b1f5dbba3",
+    "selected_transition": "112000"
+  },
+  {
+    "seed": 8,
+    "cell": "MAML_tau",
+    "sha256": "26d9e4a389af34b107bf3b77b588091b5264c7b6e773a84d32132a4376296e01",
+    "selected_transition": "246400"
+  },
+  {
+    "seed": 8,
+    "cell": "MAML_no_tau",
+    "sha256": "1cf53a4259ddc1393aef95c5ae542fbe5e4e754178386e5784cd86b1c86215bc",
+    "selected_transition": "89600"
+  },
+  {
+    "seed": 8,
+    "cell": "SAC_tau",
+    "sha256": "85f4152088457c875d368cde4f2e7cdc930ab1c09c60bc94c02758a4233b5b30",
+    "selected_transition": "67200"
+  },
+  {
+    "seed": 8,
+    "cell": "SAC_no_tau",
+    "sha256": "693f41d0ce9fa293da591911c7475e5b943d2a46a928d87b2081ff8f66ba82e7",
+    "selected_transition": "201600"
+  },
+  {
+    "seed": 9,
+    "cell": "MAML_tau",
+    "sha256": "dc476d42bb1b65386e90a2ee84e58f3f6f0d4fe9ef0417fc6c0396c02616ae56",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 9,
+    "cell": "MAML_no_tau",
+    "sha256": "ae5a085c903800af45069304f7c4d57d6f7ab4b27326fa3c5429e6b8267acb49",
+    "selected_transition": "112000"
+  },
+  {
+    "seed": 9,
+    "cell": "SAC_tau",
+    "sha256": "3096424baa4b6da81862cd61f3bacdadadce25a1e3d282e94ac52f4167b48318",
+    "selected_transition": "44800"
+  },
+  {
+    "seed": 9,
+    "cell": "SAC_no_tau",
+    "sha256": "98d00e44f9fc3fbf0f715c31e735083286f5bebb612275ddc21be9858509610d",
+    "selected_transition": "246400"
+  },
+  {
+    "seed": 10,
+    "cell": "MAML_tau",
+    "sha256": "7a3635077fa28b798372184bac8087f77a27bb7b0090251df1c15dc35ce823bf",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 10,
+    "cell": "MAML_no_tau",
+    "sha256": "d29e8a3b3361105572252bdb51c4c5854e05ea00ffc73ee0a565b8178fda30cf",
+    "selected_transition": "89600"
+  },
+  {
+    "seed": 10,
+    "cell": "SAC_tau",
+    "sha256": "29dfe281494274bb47325b4a9c6f7485eacbbac257b459b6fd0052356ae9d351",
+    "selected_transition": "44800"
+  },
+  {
+    "seed": 10,
+    "cell": "SAC_no_tau",
+    "sha256": "8d2ee8eedccb2ed8f213ec019d5e9b54e3a867b6d2ce17fcccb1079ba81d6f3a",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 11,
+    "cell": "MAML_tau",
+    "sha256": "eb645eddb6c9309bd2ff4c1c088e6e5bae8f5000513a1da4e4c697a3b4191f7c",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 11,
+    "cell": "MAML_no_tau",
+    "sha256": "1aae094d270e751b56ef58e8fbf91352df6e3804f7f2c807a085eafe2d201d7d",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 11,
+    "cell": "SAC_tau",
+    "sha256": "c6cebae8f725bfa9f2d10fe8a4e26204782a518654e9e1ba9010d3542909c598",
+    "selected_transition": "44800"
+  },
+  {
+    "seed": 11,
+    "cell": "SAC_no_tau",
+    "sha256": "67fc9def24c3321f2530880336ed8c739ead043e0e0121638b8082b51de2d346",
+    "selected_transition": "268800"
+  },
+  {
+    "seed": 12,
+    "cell": "MAML_tau",
+    "sha256": "7c61b40cec704756b41ffe7e61e58d571bc859f00dd8977ef0879a7d5f624eb7",
+    "selected_transition": "134400"
+  },
+  {
+    "seed": 12,
+    "cell": "MAML_no_tau",
+    "sha256": "80e2efbd6fe8460f8485bf1c05c31502fff30e86e6619debbc020fa9b2bcc6ab",
+    "selected_transition": "201600"
+  },
+  {
+    "seed": 12,
+    "cell": "SAC_tau",
+    "sha256": "e14712d0b2ad63c83ecd55173b5e378db9d33f9172fceca3bb92dc4e488b4e82",
+    "selected_transition": "44800"
+  },
+  {
+    "seed": 12,
+    "cell": "SAC_no_tau",
+    "sha256": "abb0ce921ec7dd11c420cfbd60c7e6bc14959d278e1f8ca81a31dc0984c73e45",
+    "selected_transition": "246400"
+  },
+  {
+    "seed": 13,
+    "cell": "MAML_tau",
+    "sha256": "c7eb5a97844618e7122e79b6958d4651d974351ba4180fd4bf94848661e27ae6",
+    "selected_transition": "67200"
+  },
+  {
+    "seed": 13,
+    "cell": "MAML_no_tau",
+    "sha256": "fcba72cf10ffb3f0f3046b32b491d999b82babdb283deec23a199fe48db9fd71",
+    "selected_transition": "67200"
+  },
+  {
+    "seed": 13,
+    "cell": "SAC_tau",
+    "sha256": "8ac107718f0c9515de037aa6a5303a37933fa2d9bc14d4d251fb96aea1d8f8b9",
+    "selected_transition": "112000"
+  },
+  {
+    "seed": 13,
+    "cell": "SAC_no_tau",
+    "sha256": "713562f4e603f80c2f0103affe510a7ae7a609be24d2322f3fa676e6acf46ea0",
+    "selected_transition": "224000"
+  }
+]
