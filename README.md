@@ -1,4 +1,4 @@
-# EAAI code and processed results
+#  code and processed results
 
 The deposit corresponds to the available `EAAI-main-review.tex` and `EAAI-supplement-review.tex` in the EAAI submission folder. The tables retain numerical precision from the banked outputs and use the case and training-seed identifiers from the original studies.
 
