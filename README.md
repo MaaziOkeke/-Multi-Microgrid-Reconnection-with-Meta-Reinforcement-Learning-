@@ -1,7 +1,4 @@
 #  code and processed results
-
-The deposit corresponds to the available `EAAI-main-review.tex` and `EAAI-supplement-review.tex` in the EAAI submission folder. The tables retain numerical precision from the banked outputs and use the case and training-seed identifiers from the original studies.
-
 Use Python 3.11. Install the recorded package versions with `python -m pip install -r requirements.txt`. Run `python verify.py` to check the headline results. Run `python plot_results.py --output regenerated` for reproducible result views based on the deposited tables. These views use the source values for Figures 6–12 with simplified styling.
 
 | Manuscript result | Deposited evidence |
